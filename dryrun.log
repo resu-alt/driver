@@ -1,0 +1,7 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory '/home/vboxuser/Desktop/driver'
+ 
+make: Leaving directory '/home/vboxuser/Desktop/driver'
+ 
+make: *** No targets.  Stop.
+
